@@ -224,7 +224,7 @@
     </div>
     <div class="pt-6 flex flex-wrap items-center justify-center gap-3">
       <a href="#rsvp" class="px-7 py-3.5 rounded-full bg-gold-500 hover:bg-gold-600 text-forest-950 font-semibold text-xs uppercase tracking-widest transition shadow-lg">Confirm Attendance</a>
-      <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Maribeth+%26+Melbhert%27s+Wedding&dates=20261230T020000Z/20261230T080000Z&details=We+can%27t+wait+to+celebrate+our+special+day+with+you+in+Bohol%21+Ceremony+at+Tagbilaran+Cathedral+%2810%3A00+AM%29+followed+by+Reception+at+Bohol+Tropics+%2812%3A00+PM%29.&location=Tagbilaran+Cathedral,+Tagbilaran+City,+Bohol,+Philippines" target="_blank" rel="noopener" class="px-5 py-3.5 rounded-full bg-white/15 hover:bg-white/25 text-white backdrop-blur-md border border-white/30 text-xs uppercase tracking-widest font-medium transition">Google Calendar</a>
+      <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Maribeth+%26+Melbhert%27s+Wedding&dates=20261230T013000Z/20261230T080000Z&details=We+can%27t+wait+to+celebrate+our+special+day+with+you+in+Bohol%21+Guest+arrival+at+Tagbilaran+Cathedral+%289%3A30+AM%29%2C+Ceremony+%2810%3A00+AM%29%2C+followed+by+Reception+at+Bohol+Tropics+%2812%3A00+PM%29.&location=Tagbilaran+Cathedral,+Tagbilaran+City,+Bohol,+Philippines" target="_blank" rel="noopener" class="px-5 py-3.5 rounded-full bg-white/15 hover:bg-white/25 text-white backdrop-blur-md border border-white/30 text-xs uppercase tracking-widest font-medium transition">Google Calendar</a>
       <button type="button" onclick="downloadICS()" class="px-5 py-3.5 rounded-full bg-white/15 hover:bg-white/25 text-white backdrop-blur-md border border-white/30 text-xs uppercase tracking-widest font-medium transition">Apple / Outlook (.ics)</button>
     </div>
   </div>
@@ -348,8 +348,8 @@
         <div class="p-4 rounded-2xl bg-white/5 border border-gold-300/25 flex items-start gap-3.5">
           <span class="text-2xl shrink-0" aria-hidden="true">📵</span>
           <div>
-            <h4 class="font-serif text-xl text-gold-300 font-semibold">No Taking of Pictures</h4>
-            <p class="text-xs text-sage-100/90 leading-relaxed mt-1">Please keep your cameras and phones tucked away during <strong>both the Church Ceremony and the Reception</strong>. Let our official photographers capture the day while you enjoy the moment with us.</p>
+            <h4 class="font-serif text-xl text-gold-300 font-semibold">No Taking of Pictures (Church Only)</h4>
+            <p class="text-xs text-sage-100/90 leading-relaxed mt-1">Please keep your cameras and phones tucked away during the <strong>Church Ceremony</strong> so our official photographers can capture the sacred moments freely. Feel free to take photos at the reception!</p>
           </div>
         </div>
       </div>
@@ -371,8 +371,8 @@
       <!-- Entourage Quick Name Search Bar -->
       <div class="max-w-md mx-auto">
         <div class="relative flex items-center">
-          <svg class="w-4 h-4 text-sage-600 absolute left-3.5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
-          <input id="entourageSearch" type="search" oninput="filterEntourage(this.value)" placeholder="Search your name in the entourage..." aria-label="Search your name in the entourage" class="w-full pl-10 pr-20 py-2.5 rounded-full bg-sage-50/80 border border-sage-600/25 text-xs sm:text-sm text-forest-900 placeholder:text-sage-600 focus:outline-none focus:ring-2 focus:ring-gold-500 transition">
+          <svg class="w-4 h-4 text-sage-700 absolute left-3.5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+          <input id="entourageSearch" type="search" oninput="filterEntourage(this.value)" placeholder="Search your name in the entourage..." aria-label="Search your name in the entourage" class="w-full pl-10 pr-20 py-2.5 rounded-full bg-sage-50/80 border border-sage-600/25 text-xs sm:text-sm text-forest-900 placeholder:text-sage-700 focus:outline-none focus:ring-2 focus:ring-gold-500 transition">
           <button type="button" id="entourageSearchClear" onclick="clearEntourageSearch()" class="hidden absolute right-3 text-[11px] font-semibold uppercase tracking-wider text-gold-600 hover:text-forest-900 px-2 py-0.5">Clear</button>
         </div>
         <p id="entourageSearchCount" class="hidden text-xs text-gold-600 font-medium mt-2" role="status" aria-live="polite"></p>
@@ -590,7 +590,7 @@
       <button type="button" class="group relative block w-full overflow-hidden rounded-2xl border border-sage-600/20 bg-gray-50 cursor-pointer shadow-sm" onclick="openModal(this.querySelector('img').src,'Dress code guide')" aria-label="Enlarge the dress code guide">
         <img src="https://kokvafvtayqrczqzgftx.supabase.co/storage/v1/object/public/gallery-images/00337716-3dc5-47c8-85b1-e2cd8d24ea85/1780471107107-xq5e7tkgl7.jpg" alt="Dress code guide showing semi-formal attire and suggested colors" class="w-full h-auto object-contain group-hover:scale-[1.02] transition duration-300" loading="lazy" referrerpolicy="no-referrer">
       </button>
-      <p class="text-xs text-sage-600">Tap guide to enlarge</p>
+      <p class="text-xs text-sage-700">Tap guide to enlarge</p>
       <div>
         <h3 class="text-3xl font-serif text-forest-900 mb-2">Semi-Formal Attire</h3>
         <p class="text-forest-800/80 text-sm leading-relaxed max-w-md mx-auto"><strong>Gentlemen:</strong> A suit, blazer, Barong, or long-sleeved button-down with slacks (tie optional).<br><strong>Ladies:</strong> A midi/maxi dress or smart semi-formal separates.</p>
@@ -723,7 +723,7 @@
       <div class="text-center mb-6">
         <span class="text-xs uppercase tracking-[0.25em] text-sage-700 font-semibold block mb-1">Be Our Guest</span>
         <h2 class="text-4xl font-serif text-forest-900 mb-2">RSVP</h2>
-        <p class="text-forest-800/80 text-sm">Kindly respond on or before <strong>November 30, 2026</strong></p>
+        <p class="text-forest-800/80 text-sm">Kindly respond on or before <strong>December 23, 2026</strong></p>
 
         <!-- Dynamic Reserved Seats Banner inside RSVP Card -->
         <div id="rsvp-personalized-banner" class="hidden mt-4 p-3.5 rounded-2xl bg-sage-50 border border-gold-400/40 text-forest-900 text-xs space-y-0.5 shadow-inner">
@@ -736,7 +736,7 @@
       <div id="savedRsvpPass" class="hidden space-y-4"></div>
 <div class="mb-5 p-3.5 rounded-2xl bg-sage-50 border border-sage-600/20 text-xs text-forest-800/90 text-left space-y-1">
         <p>✦ <strong>Adults-Only Event:</strong> No children allowed, except those in the official entourage.</p>
-        <p>✦ <strong>Unplugged Celebration:</strong> Kindly refrain from taking photos at the church and reception.</p>
+        <p>✦ <strong>Unplugged Ceremony:</strong> Kindly refrain from taking photos during the church ceremony (photos are welcome at the reception!).</p>
       </div>
       
       <form id="rsvpForm" class="space-y-5" novalidate>
@@ -760,19 +760,19 @@
               <label for="rsvp-guests" class="block text-xs uppercase tracking-wider text-sage-700 font-semibold">Number of Guests (Including Yourself)</label>
               <span id="rsvp-seats-hint" class="hidden text-[11px] font-semibold text-gold-600 bg-gold-300/20 px-2 py-0.5 rounded-full"></span>
             </div>
-            <input id="rsvp-guests" type="number" name="participants" min="1" max="5" value="1" required inputmode="numeric" oninput="renderCompanionInputs()" class="w-full px-4 py-3 rounded-xl border border-sage-600/30 focus:outline-none focus:ring-2 focus:ring-sage-600 bg-sage-50/40 text-forest-900 read-only:bg-sage-100/70 read-only:cursor-not-allowed">
+            <input id="rsvp-guests" type="number" name="participants" min="1" max="5" value="1" required inputmode="numeric" oninput="renderCompanionInputs()" onblur="clampGuestInput()" class="w-full px-4 py-3 rounded-xl border border-sage-600/30 focus:outline-none focus:ring-2 focus:ring-sage-600 bg-sage-50/40 text-forest-900 read-only:bg-sage-100/70 read-only:cursor-not-allowed">
           </div>
 
           <!-- Dynamic Companion Full Name Inputs -->
           <div id="companionFieldsWrap" class="hidden p-4 rounded-2xl bg-sage-50/80 border border-sage-600/20 space-y-3">
             <div class="flex items-center justify-between">
-              <span class="text-[11px] uppercase tracking-wider text-sage-700 font-semibold">Accompanying Guest Names <span class="normal-case font-normal text-sage-600">(for seating chart)</span></span>
+              <span class="text-[11px] uppercase tracking-wider text-sage-700 font-semibold">Accompanying Guest Names <span class="normal-case font-normal text-sage-700">(for seating chart)</span></span>
             </div>
             <div id="companionInputsList" class="space-y-2.5"></div>
           </div>
         </div>
         <div>
-          <label for="rsvp-message" class="block text-xs uppercase tracking-wider text-sage-700 font-semibold mb-1.5">Message for the Couple <span class="normal-case tracking-normal font-normal text-sage-600">(optional)</span></label>
+          <label for="rsvp-message" class="block text-xs uppercase tracking-wider text-sage-700 font-semibold mb-1.5">Message for the Couple <span class="normal-case tracking-normal font-normal text-sage-700">(optional)</span></label>
           <textarea id="rsvp-message" name="message" rows="3" maxlength="500" placeholder="Well wishes, dietary needs, or song requests" class="w-full px-4 py-3 rounded-xl border border-sage-600/30 focus:outline-none focus:ring-2 focus:ring-sage-600 bg-sage-50/40 text-forest-900"></textarea>
         </div>
         <div style="position:absolute;left:-9999px" aria-hidden="true">
@@ -882,7 +882,7 @@
             <button type="button" id="copyMsgBtn" onclick="copyInviteLink(true)" class="w-full py-3 px-4 bg-gold-500 hover:bg-gold-600 text-forest-950 rounded-xl text-xs uppercase tracking-widest font-semibold transition">Copy Invite Text</button>
             <button type="button" id="shareSingleBtn" onclick="shareSingleGuestInvite(this)" class="w-full py-3 px-4 bg-sage-700 hover:bg-forest-800 text-white rounded-xl text-xs uppercase tracking-widest font-semibold transition flex items-center justify-center gap-1.5 shadow-sm">
               <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/></svg>
-              <span>Share via Messenger</span>
+              <span id="shareSingleLabel">Share via Messenger</span>
             </button>
           </div>
         </div>
@@ -945,7 +945,7 @@
               </thead>
               <tbody id="batchTableBody" class="divide-y divide-sage-600/15">
                 <tr>
-                  <td colspan="5" class="py-8 text-center text-sage-600 italic">Paste your guest list above or tap "Load Entourage Sample" to generate links.</td>
+                  <td colspan="5" class="py-8 text-center text-sage-700 italic">Paste your guest list above or tap "Load Entourage Sample" to generate links.</td>
                 </tr>
               </tbody>
             </table>
@@ -1021,7 +1021,7 @@
               </thead>
               <tbody id="rsvpLiveTableBody" class="divide-y divide-sage-600/15">
                 <tr>
-                  <td colspan="6" class="py-10 text-center text-sage-600 italic">Tap "Refresh Sheet" to load live RSVPs from Google Sheets.</td>
+                  <td colspan="6" class="py-10 text-center text-sage-700 italic">Tap "Refresh Sheet" to load live RSVPs from Google Sheets.</td>
                 </tr>
               </tbody>
             </table>
@@ -1088,7 +1088,7 @@
             <input id="customGuestSeats" type="number" min="1" max="15" value="2" inputmode="numeric" aria-label="Reserved seats" class="w-14 px-2 py-2 sm:py-1.5 rounded-lg border border-sage-600/30 bg-white text-base sm:text-xs text-forest-900 text-center">
             <button type="button" onclick="addCustomGuestToTracker()" class="px-3 py-2 sm:py-1.5 rounded-lg bg-gold-500 hover:bg-gold-600 text-forest-950 text-[11px] uppercase tracking-wider font-semibold transition shrink-0">+ Add</button>
           </div>
-          <button type="button" onclick="resetCustomMasterGuests()" class="text-[11px] text-sage-600 hover:text-red-700 underline self-end sm:self-auto px-1" title="Reset to default 44 Entourage parties">Reset Custom</button>
+          <button type="button" onclick="resetCustomMasterGuests()" class="text-[11px] text-sage-700 hover:text-red-700 underline self-end sm:self-auto px-1" title="Reset to default 44 Entourage parties">Reset Custom</button>
         </div>
 
         <!-- Pending Invites Table (Stacked Mobile Cards on Phones, Table on Desktop) -->
@@ -1116,7 +1116,7 @@
 
 <footer class="text-center py-10 px-4 text-xs text-sage-700 border-t border-sage-600/20 bg-white/60 relative z-10 space-y-2">
   <p class="font-serif text-2xl text-forest-900">Maribeth Poncia Palapar &amp; Melbhert Boiser</p>
-  <p class="tracking-widest uppercase text-[11px] text-sage-600">December 30, 2026 • Bohol, Philippines</p>
+  <p class="tracking-widest uppercase text-[11px] text-sage-700">December 30, 2026 • Bohol, Philippines</p>
   <p id="secretAdminTrigger" onclick="handleSecretAdminTap()" class="pt-2 text-sage-700/70 select-none cursor-pointer inline-block px-3 py-1 rounded-lg active:bg-sage-100/60 transition" style="touch-action: manipulation;" title="Tap 5 times to open Couple's Command Center">&copy; 2026 Maribeth &amp; Melbhert. All Rights Reserved.</p>
 </footer>
 
@@ -1130,8 +1130,6 @@ const GIFT_ACCOUNTS = {      // shown under each QR with a Copy button; leave ''
   gcash: { name: '', number: '' }
 };
 const GOOD_TO_KNOW = [       // cards with empty text are skipped; the section & nav link hide if all are empty
-  { title: 'Adults-Only Celebration', text: 'While we adore your little ones, we kindly request an adults-only celebration. Children are respectfully not allowed, except for those who are part of the official wedding entourage.' },
-  { title: 'Unplugged Ceremony & Reception', text: 'We invite you to be fully present with us! Please refrain from taking photos or videos during both the Church Ceremony and the Reception. Our official photographers will capture every moment to share with you.' },
   { title: 'Arrival & Seating', text: 'Kindly arrive by 9:30 AM so everyone is seated before the processional at Tagbilaran Cathedral. Please keep phones on silent throughout the Holy Mass.' },
   { title: 'Where to Stay', text: 'Tagbilaran City has many hotels within minutes of both venues. December is peak season in Bohol, so we recommend booking early.' },
   { title: 'Parking & Getting Around', text: 'Complimentary parking is available at both Tagbilaran Cathedral and Bohol Tropics Resort. Tricycles and taxis are also readily available between venues.' },
@@ -1145,7 +1143,7 @@ const DEFAULT_ENTOURAGE_MASTER = [
   { name: 'Mrs. Aida M. Palapar', seats: 2, role: 'Parents' },
   { name: 'Mr. Alberto B. Boiser & Mrs. Carmelita A. Boiser', seats: 2, role: 'Parents' },
   { name: 'Mr. Alex Y. Ranoco & Mrs. Zotica U. Ranoco', seats: 2, role: 'Principal Sponsors' },
-  { name: 'Mr. German T. Palapar & Mrs. Emilia J. Palapar', seats: 2, role: 'Principal Sponsors' },
+  { name: 'Hon. German T. Palapar & Mrs. Emilia J. Palapar', seats: 2, role: 'Principal Sponsors' },
   { name: 'Mr. Avito S. Andoy & Mrs. Cleopatra P. Andoy', seats: 2, role: 'Principal Sponsors' },
   { name: 'Hon. Manuel G. Jayectin & Mrs. Julieta P. Hilot', seats: 2, role: 'Principal Sponsors' },
   { name: 'Mr. Wilfredo L. Miano & Dr. Zenaida L. Miano', seats: 2, role: 'Principal Sponsors' },
@@ -1173,7 +1171,7 @@ const DEFAULT_ENTOURAGE_MASTER = [
   { name: 'Mr. Ramcel B. Baquial & Mrs. Doreen Yvonne P. Baquial', seats: 2, role: 'Honor Attendants' },
   { name: 'Mr. Jerome B. Palapar & Mrs. Rosemarie P. Legaspi', seats: 2, role: 'Honor Attendants' },
   { name: 'Mr. Sherwin C. Achas & Mrs. Maria Ezra T. Achas', seats: 2, role: 'Secondary Sponsors' },
-  { name: 'Mr. Niño G. Lagumbay & Mrs. Bernarda T. Lagumbay', seats: 2, role: 'Secondary Sponsors' },
+  { name: 'Mr. Niño G. Lagumbay & Dr. Bernarda T. Lagumbay', seats: 2, role: 'Secondary Sponsors' },
   { name: 'Atty. Jansyl Lovan P. Tumanda & Mrs. Merry Yvonne L. Tumanda', seats: 2, role: 'Secondary Sponsors' },
   { name: 'Mr. Francis Albert B. Jubac & Mrs. Lourdes L. Jubac', seats: 2, role: 'Secondary Sponsors' },
   { name: 'Mr. John Loyd U. Ranoco', seats: 1, role: 'Bridal Party' },
@@ -1200,15 +1198,15 @@ function downloadICS() {
     'BEGIN:VEVENT',
     'UID:maribeth-melbhert-20261230@wedding.bohol',
     'DTSTAMP:20260101T000000Z',
-    'DTSTART:20261230T020000Z',
+    'DTSTART:20261230T013000Z',
     'DTEND:20261230T080000Z',
     'SUMMARY:Maribeth & Melbhert\'s Wedding',
-    'DESCRIPTION:We can\'t wait to celebrate our special day with you in Bohol! Ceremony at Tagbilaran Cathedral (10:00 AM, please arrive by 9:30 AM) followed by Lunch Reception at Bohol Tropics Resort (12:00 PM).',
+    'DESCRIPTION:We can\'t wait to celebrate our special day with you in Bohol! Guest arrival at Tagbilaran Cathedral (9:30 AM), Ceremony (10:00 AM), followed by Lunch Reception at Bohol Tropics Resort (12:00 PM).',
     'LOCATION:St. Joseph the Worker Cathedral-Shrine, Tagbilaran City, Bohol, Philippines',
     'BEGIN:VALARM',
     'TRIGGER:-P1D',
     'ACTION:DISPLAY',
-    'DESCRIPTION:Reminder: Maribeth & Melbhert\'s Wedding Tomorrow at 10:00 AM',
+    'DESCRIPTION:Reminder: Maribeth & Melbhert\'s Wedding Tomorrow at 9:30 AM (Ceremony 10:00 AM)',
     'END:VALARM',
     'END:VEVENT',
     'END:VCALENDAR'
@@ -1305,6 +1303,18 @@ function applyGuestPersonalization() {
 }
 
 /* ---------- Dynamic Companion Name Fields ---------- */
+function clampGuestInput() {
+  const guestInputEl = document.getElementById('rsvp-guests');
+  if (!guestInputEl) return;
+  const minAllowed = parseInt(guestInputEl.min, 10) || 1;
+  const maxAllowed = parseInt(guestInputEl.max, 10) || 15;
+  let val = parseInt(guestInputEl.value, 10);
+  if (isNaN(val) || val < minAllowed) val = minAllowed;
+  if (val > maxAllowed) val = maxAllowed;
+  guestInputEl.value = String(val);
+  renderCompanionInputs();
+}
+
 function renderCompanionInputs(prefillNames = []) {
   const statusEl = document.getElementById('rsvp-status');
   const guestInputEl = document.getElementById('rsvp-guests');
@@ -1313,6 +1323,8 @@ function renderCompanionInputs(prefillNames = []) {
   if (!guestInputEl || !wrap || !list) return;
 
   const isAttending = !statusEl || statusEl.value !== "I can't make it.";
+  if (isAttending && guestInputEl.value === '') return;
+
   const maxAllowed = parseInt(guestInputEl.max, 10) || 15;
   let totalGuests = parseInt(guestInputEl.value, 10) || 1;
   if (totalGuests > maxAllowed) {
@@ -1519,13 +1531,13 @@ function buildGuestUrl(name, seats) {
 function buildGuestMessage(name, seats, url) {
   const gName = name || 'our dear guest';
   const gSeats = seats || 1;
-  return `Dear ${gName},\n\nWith joyful hearts, we invite you to celebrate our wedding on Wednesday, December 30, 2026 in St. Joseph the Worker Cathedral-Shrine and reception at Bohol Tropics Tagbilaran, Bohol! We have reserved ${gSeats} ${gSeats === 1 ? 'seat' : 'seats'} in your honor.\n\nView your personalized invitation & RSVP here:\n${url}\n\nWith love,\nMaribeth & Melbhert`;
+  return `Dear ${gName},\n\nWith joyful hearts, we invite you to celebrate our wedding on Wednesday, December 30, 2026 at St. Joseph the Worker Cathedral-Shrine and reception at Bohol Tropics Tagbilaran, Bohol! We have reserved ${gSeats} ${gSeats === 1 ? 'seat' : 'seats'} in your honor.\n\nView your personalized invitation & RSVP here:\n${url}\n\nWith love,\nMaribeth & Melbhert`;
 }
 
 function buildFollowUpMessage(name, seats, url) {
   const gName = name || 'our dear guest';
   const gSeats = seats || 1;
-  return `Warmest greetings, ${gName}! ✨\n\nWe are finalizing our reception seating chart for our wedding on December 30, 2026 at Tagbilaran Cathedral & Bohol Tropics Resort, where we have reserved ${gSeats} ${gSeats === 1 ? 'seat' : 'seats'} in your honor.\n\nWhenever you have a moment, kindly confirm your attendance on or before November 30, 2026 using your personalized link below:\n${url}\n\nWe would be so honored to celebrate with you!\nWith love,\nMaribeth & Melbhert`;
+  return `Warmest greetings, ${gName}! ✨\n\nWe are finalizing our reception seating chart for our wedding on December 30, 2026 at Tagbilaran Cathedral & Bohol Tropics Resort, where we have reserved ${gSeats} ${gSeats === 1 ? 'seat' : 'seats'} in your honor.\n\nWhenever you have a moment, kindly confirm your attendance on or before December 23, 2026 using your personalized link below:\n${url}\n\nWe would be so honored to celebrate with you!\nWith love,\nMaribeth & Melbhert`;
 }
 
 /* ---------- Mobile Web Share API (Messenger / Native Share) + Clipboard Fallback ---------- */
@@ -1608,6 +1620,10 @@ function switchBuilderTab(mode) {
 }
 
 function openLinkGenerator(defaultMode) {
+  const shareLabelEl = document.getElementById('shareSingleLabel');
+  if (shareLabelEl) {
+    shareLabelEl.textContent = navigator.share ? 'Share via Messenger' : 'Copy Full Invite';
+  }
   linkGenModal.classList.remove('hidden');
   linkGenModal.classList.add('flex');
   document.body.classList.add('modal-open');
@@ -1757,8 +1773,8 @@ function renderBatchTable() {
     const btnShare = document.createElement('button');
     btnShare.type = 'button';
     btnShare.className = 'px-2.5 py-2 sm:py-1 rounded-lg bg-sage-700 hover:bg-forest-800 text-white text-[10px] uppercase tracking-wider font-semibold transition text-center';
-    btnShare.textContent = 'Share ↗';
-    btnShare.title = 'Share personalized invitation via Messenger or other apps';
+    btnShare.textContent = navigator.share ? 'Share ↗' : 'Copy All';
+    btnShare.title = navigator.share ? 'Share personalized invitation via Messenger or other apps' : 'Copy full personalized invitation text';
     btnShare.onclick = () => shareGuestInvite(row.name, row.seats, row.url, row.message, btnShare);
 
     actionWrap.append(btnLink, btnMsg, btnShare);
@@ -2102,8 +2118,8 @@ function renderPendingTracker() {
     const btnShare = document.createElement('button');
     btnShare.type = 'button';
     btnShare.className = 'px-2.5 py-2 sm:py-1 rounded-lg bg-sage-700 hover:bg-forest-800 text-white text-[10px] uppercase tracking-wider font-semibold transition text-center';
-    btnShare.textContent = 'Share ↗';
-    btnShare.title = 'Share personalized reminder via Messenger or other apps';
+    btnShare.textContent = navigator.share ? 'Share ↗' : 'Copy All';
+    btnShare.title = navigator.share ? 'Share personalized reminder via Messenger or other apps' : 'Copy full personalized reminder text';
     btnShare.onclick = () => shareGuestInvite(row.name, row.seats, row.url, row.state === 'pending' ? row.followUpMsg : row.inviteMsg, btnShare);
 
     actionWrap.append(btnLink, btnRemind, btnShare);
@@ -2254,6 +2270,7 @@ function normalizeSheetRow(raw, idx) {
     companions,
     message,
     submittedAt,
+    hasSheetCheckinField: sheetCheckin !== '',
     sheetCheckedIn: Boolean(sheetCheckin && !/^(false|no|0)$/i.test(sheetCheckin))
   };
 }
@@ -2266,7 +2283,7 @@ async function fetchLiveRsvps() {
   if (notice) notice.classList.add('hidden');
 
   try {
-    const res = await fetch(RSVP_URL + '?action=list&t=' + Date.now(), { method: 'GET', redirect: 'follow' });
+    const res = await fetch(RSVP_URL + '?action=list&pin=' + encodeURIComponent(ADMIN_PIN) + '&t=' + Date.now(), { method: 'GET', redirect: 'follow' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const json = await res.json();
     const rawList = Array.isArray(json) ? json : (Array.isArray(json.rows) ? json.rows : (Array.isArray(json.data) ? json.data : []));
@@ -2291,7 +2308,12 @@ async function fetchLiveRsvps() {
 
     const checkins = getLocalCheckins();
     liveRsvpRows.forEach(r => {
-      if (r.sheetCheckedIn) checkins[r.id] = true;
+      if (r.hasSheetCheckinField) {
+        if (r.sheetCheckedIn) checkins[r.id] = true;
+        else delete checkins[r.id];
+      } else if (r.sheetCheckedIn) {
+        checkins[r.id] = true;
+      }
     });
     saveLocalCheckins(checkins);
 
@@ -2364,6 +2386,7 @@ function processScannedGuestCheckin() {
 
   const body = new URLSearchParams();
   body.append('action', 'checkin');
+  body.append('pin', ADMIN_PIN);
   body.append('name', matchedRow.name);
   body.append('checked_in', 'true');
   const checkinUrl = RSVP_URL + (RSVP_URL.includes('?') ? '&' : '?') + body.toString();
@@ -2420,6 +2443,7 @@ function toggleGuestCheckin(guestId, guestName) {
 
   const body = new URLSearchParams();
   body.append('action', 'checkin');
+  body.append('pin', ADMIN_PIN);
   body.append('name', guestName);
   body.append('checked_in', String(nextState));
   const checkinUrl = RSVP_URL + (RSVP_URL.includes('?') ? '&' : '?') + body.toString();
@@ -2684,6 +2708,7 @@ function openInvitation() {
   if (!introOverlay || introOverlay.classList.contains('opening')) return;
   introOverlay.classList.add('opening');
   document.body.classList.remove('intro-locked');
+  startLeaves();
   if (musicAvailable) {
     fadeInMusic(0.75, 1600);
   }
@@ -2848,7 +2873,8 @@ function animateLeaves() {
 }
 
 function startLeaves() {
-  if (prefersReducedMotion) {
+  const introStillCovering = introOverlay && !introOverlay.classList.contains('opening') && introOverlay.style.display !== 'none';
+  if (prefersReducedMotion || document.hidden || introStillCovering) {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     if (leavesAnimationId) cancelAnimationFrame(leavesAnimationId);
     leavesAnimationId = null;
@@ -3151,7 +3177,7 @@ updateCountdown();
 
 /* ---------- RSVP & Persisted Pass ---------- */
 const RSVP_STORAGE_KEY = 'mm_wedding_rsvp_record_v2';
-const RSVP_DEADLINE = new Date('2026-11-30T23:59:59+08:00').getTime();
+const RSVP_DEADLINE = new Date('2026-12-23T23:59:59+08:00').getTime();
 const form = document.getElementById('rsvpForm'),
       submitBtn = document.getElementById('submitBtn'),
       guestCountWrapper = document.getElementById('guestCountWrapper'),
@@ -3569,7 +3595,7 @@ form.addEventListener('submit', async e => {
 // Restore saved RSVP Pass on page load if guest matches or no conflicting guest param
 try {
   const savedRaw = localStorage.getItem(RSVP_STORAGE_KEY);
-  if (savedRaw && Date.now() <= RSVP_DEADLINE) {
+  if (savedRaw) {
     const parsed = JSON.parse(savedRaw);
     const sameGuestOrGeneric = !invitedGuestName || (parsed.name && parsed.name.toLowerCase() === invitedGuestName.toLowerCase());
     if (parsed && parsed.name && sameGuestOrGeneric) {
